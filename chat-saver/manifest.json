@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Chat Saver",
+  "version": "1.0",
+  "description": "Save a whole AI chat as PDF, Markdown or JSON.",
+  "permissions": ["activeTab", "scripting", "storage", "unlimitedStorage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}
